@@ -1,0 +1,6 @@
+{
+  "name": "Neon SVG Studio",
+  "description": "An interactive vector playground and AI SVG generator. Customize glowing neon designs, edit code in real-time, and convert concepts or images into pristine SVGs with Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
